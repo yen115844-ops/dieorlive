@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "229986498818",
+    "project_id": "dieorlive-d671b",
+    "storage_bucket": "dieorlive-d671b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:229986498818:android:229e0efea77da63e696a1b",
+        "android_client_info": {
+          "package_name": "com.trancongtien.dieorlive"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCU6TeS1zZZrI8rnzHiemgn8D1AM22qEdk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
